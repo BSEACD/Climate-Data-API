@@ -1,9 +1,19 @@
-# External Libraries required for the Climate Data API script
-requests
-numpy
-rasterio
-pandas
-geopandas
-python-dateutil
-shapely
-regex
+# Python Libraries required for the PRISM Climate API tool
+- pandas
+- requests
+- numpy
+- rasterio
+- geopandas
+- shapely
+- os
+- csv
+- logging
+- traceback
+- sys
+- regex
+- datetime
+- shutil
+- zipfile
+- setuptools
+- dataclasses
+- typing
